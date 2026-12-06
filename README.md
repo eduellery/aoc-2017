@@ -17,9 +17,9 @@ Language of choice: [Java](https://en.wikipedia.org/wiki/Java_(programming_langu
 
 ### History
 
-I actually started Advent of Code in 2017 using Java. I decided to do the previous 2 years (2015, 2016) in Python to practice a bit and continued with relative consistency, choosing different languages each year. Unfortunately, I lost most of my 2017 solutions, and the files I was able to recover were a mess. Back then, I wasn’t focused on writing clean, maintainable code or exploring clever tricks — my only goal was to solve the “puzzle of the day” and throw away the code.
+I actually started Advent of Code in 2017 using Java. I did the previous 2 years (2015, 2016) in Python to practice a bit, then continued with relative consistency, choosing a different language each year. Unfortunately, I lost most of my 2017 solutions, and the files I recovered were a mess. Back then, I wasn’t focused on writing clean, maintainable code or exploring clever tricks — my only goal was to solve the “puzzle of the day” and throw away the code.
 
-Since I decided to keep repos for all AoC editions, I came back to it and refactored my solutions using the latest version I had gotten acquainted with: Java 17. It also felt like a fitting choice for 2017.
+After deciding to keep repos for all AoC editions, I came back to it and refactored my solutions using the latest version I had gotten acquainted with: Java 17. It also felt like a fitting choice for 2017.
 
 ### Previous Editions
 
@@ -74,4 +74,4 @@ Since I decided to keep repos for all AoC editions, I came back to it and refact
 [^disclaimer]: **Disclaimer**: I do AoC for fun and to learn new languages and new tricks. Part of my learning process (also for fun, even if I
 already have experience with some language), is to check what other users do and learn things from them. I can't help but incorporate
 their cool, clean, concise ideas into my code. Sometimes their code is *so* much better than mine that I end up replacing my whole code!
-So I *do* come up with answers on my own, but I can't claim being the author of anything here - I'm not tracking what is mine and what I replaced. 🤷🏽‍
+So I *do* come up with answers on my own, but I can't claim to be the author of anything here - I'm not tracking what is mine and what I replaced. 🤷🏽‍
