@@ -28,6 +28,8 @@ After deciding to keep repos for all AoC editions, I came back to it and refacto
 | [2015](https://adventofcode.com/2015) | [eduellery/aoc-2015](https://github.com/eduellery/aoc-2015) | Python | 
 | [2016](https://adventofcode.com/2016) | [eduellery/aoc-2016](https://github.com/eduellery/aoc-2016) | Python | 
 
+Next year will be hosted [here](https://github.com/eduellery/aoc-2018).
+
 ## Problems, Solutions and Blog Posts
 
 | Problem | Solution | Blog Post |
