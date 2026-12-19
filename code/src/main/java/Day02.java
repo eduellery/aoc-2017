@@ -18,14 +18,12 @@ public record Day02(int part1, int part2) {
     private static List<Integer> parseLine(String line) {
         return Arrays.stream(line.split("\\t")).map(Integer::parseInt).collect(Collectors.toList());
     }
-    ;
 
     private static int solvePart1(List<Integer> numbers) {
         IntSummaryStatistics stats =
                 numbers.stream().mapToInt(Integer::intValue).summaryStatistics();
         return stats.getMax() - stats.getMin();
     }
-    ;
 
     private static int solvePart2(List<Integer> numbers) {
         return numbers.stream()
@@ -33,5 +31,4 @@ public record Day02(int part1, int part2) {
                 .findFirst()
                 .get();
     }
-    ;
 }

@@ -33,7 +33,6 @@ public record Day03(int part1, int part2) {
 
         return getManhattanDistance(pos.x(), pos.y());
     }
-    ;
 
     private static int solvePart2(int input) {
         Map<Position, Integer> values = new HashMap<>();
@@ -63,7 +62,6 @@ public record Day03(int part1, int part2) {
 
         return value;
     }
-    ;
 
     private static int setValue(Map<Position, Integer> values, Position pos) {
         return pos.neighbors().stream()
